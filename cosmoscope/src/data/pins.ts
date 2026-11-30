@@ -36,6 +36,29 @@ export interface Pin {
 
 export const PINS: Pin[] = [
   {
+    id: "ngc-4394",
+    date: "2026-11-24",
+    title: "A bar of stars",
+    object: "NGC 4394",
+    ra: [12, 25, 55.6],
+    dec: [18, 12, 51],
+    mly: 55,
+    constellation: "Coma Berenices, Berenice's Hair",
+    image: {
+      src: "https://assets.science.nasa.gov/content/dam/science/missions/hubble/galaxies/spiral/Hubble_NGC4394_potm2611a.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      alt: "A spiral galaxy seen face on, with a bright centre and a straight bar of stars running across it, and spiral arms winding out from the ends of the bar.",
+      credit: "ESA/Hubble & NASA, E. Peng, D. Thilker and the MAUVE-HST Team",
+      licence: "CC BY 4.0",
+    },
+    source: { label: "NASA: Hubble's new view of NGC 4394 raises the bar", href: "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/" },
+    body: [
+      "NGC 4394 is a barred spiral galaxy about 55 million light years away. It is one of more than a thousand galaxies in the Virgo Cluster, the nearest large cluster of galaxies to us, and it sits close in the sky to the much bigger galaxy Messier 85.",
+      "A straight bar of stars crosses its centre, and the spiral arms begin at the ends of the bar. Bars like this are common: about two thirds of nearby spiral galaxies have one, including our own Milky Way, so this is roughly how our galaxy would look from far above. A bar may form when a galaxy's disc becomes unstable, or when it is pulled on by its neighbours.",
+      "Hubble first photographed NGC 4394 about ten years ago, as a side view while it was mainly observing Messier 85. This new version adds observations from a programme comparing galaxies in crowded clusters like Virgo with galaxies on their own, to learn how they stop making stars. Measuring the ages of a galaxy's star clusters shows how its star formation has changed, and NGC 4394 is one of 40 galaxies studied this way.",
+      "Its light left about 55 million years ago, around the time the earliest horses appeared, animals no bigger than a small dog.",
+    ],
+  },
+  {
     id: "at2016blu",
     date: "2026-11-09",
     title: "A star with a hidden partner",
