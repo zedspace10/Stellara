@@ -7,6 +7,7 @@
 // Meteor showers: International Meteor Organization working list (typical annual dates).
 
 import { heliocentric } from "./ephemeris";
+import { moonPosition, sunPosition } from "./skyChart";
 
 const DEG = Math.PI / 180;
 const DAY = 86400000;
@@ -89,7 +90,11 @@ export function moon(timeMs: number): MoonInfo {
   const nextFull = full > timeMs ? full : moonPhaseTime(k + 1.5);
 
   const fraction = (timeMs - prevNew) / (nextNew - prevNew);
-  const illumination = Math.round(((1 - Math.cos(2 * Math.PI * fraction)) / 2) * 100);
+  // How much is lit comes from the real angle between the Moon and the Sun in the sky. Going by
+  // time since new Moon alone can be up to 8 points out, because the Moon's speed varies.
+  const mp = moonPosition(timeMs), sp = sunPosition(timeMs);
+  const cosElongation = Math.sin(mp.dec) * Math.sin(sp.dec) + Math.cos(mp.dec) * Math.cos(sp.dec) * Math.cos(mp.ra - sp.ra);
+  const illumination = Math.round(((1 - cosElongation) / 2) * 100);
   const f = fraction;
   const name =
     f < 0.034 || f > 0.966 ? "New Moon"

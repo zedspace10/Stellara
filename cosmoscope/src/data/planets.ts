@@ -125,6 +125,6 @@ export const planets = [
     distance: "4.50B km",
     moons: 16,
     day: "16.1 hours",
-    description: "The farthest planet, a deep blue ice giant with the strongest winds we know of. It takes about 165 years to go once around the Sun."
+    description: "The farthest planet, a deep blue ice giant with the strongest winds in the Solar System. It takes about 165 years to go once around the Sun."
   }
 ];

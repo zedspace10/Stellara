@@ -34,7 +34,7 @@ const NOTABLE_FACTS: Record<string, string[]> = {
   jupiter: [
     "Jupiter's Great Red Spot is a storm wider than Earth that has lasted at least 190 years.",
     "Jupiter's gravity shapes the orbits of asteroids and comets across the Solar System.",
-    "Jupiter has 101 known moons, including Ganymede, the largest moon in the Solar System.",
+    "Jupiter has more than 100 known moons, including Ganymede, the largest moon in the Solar System.",
   ],
   saturn: [
     "Saturn's main rings stretch about 280,000 km across, yet in many places are only about 10 metres thick.",
@@ -58,7 +58,7 @@ const NOTABLE_FACTS: Record<string, string[]> = {
 const VISITING_NOW: Record<string, { name: string; text: string }> = {
   mercury: {
     name: "BepiColombo",
-    text: "Europe and Japan's mission reached Mercury on 21 November 2026, after eight years in space, and fired its engines to let the planet's gravity catch it. Its two orbiters, Europe's MPO and Japan's Mio, are due to part in December and start their science in spring 2027. Only one spacecraft has orbited Mercury before: NASA's MESSENGER, from 2011 to 2015.",
+    text: "Europe and Japan's mission reached Mercury on 21 November 2026, after eight years in space, and fired its engines to let the planet's gravity catch it. Its two orbiters, Europe's MPO and Japan's Mio, were set to separate on 9 and 10 December, with their science due to start in spring 2027. Only one spacecraft has orbited Mercury before: NASA's MESSENGER, from 2011 to 2015.",
   },
 };
 
