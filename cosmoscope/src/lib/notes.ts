@@ -55,7 +55,7 @@ export const DESTINATIONS: Destination[] = [
   planet("jupiter", "Jupiter", "The largest planet, with a storm wider than Earth."),
   planet("saturn", "Saturn", "The ringed planet. Its rings are mostly ice."),
   planet("uranus", "Uranus", "An ice giant that rolls around the Sun on its side."),
-  planet("neptune", "Neptune", "The farthest planet, with the fastest winds we know of."),
+  planet("neptune", "Neptune", "The farthest planet, with the fastest winds in the Solar System."),
   { id: "proxima", name: "Proxima Centauri", kind: "star", ra: 14.4953, dec: -62.679, ly: 4.24, constellation: "Centaurus", line: "The nearest star to the Sun." },
   { id: "sirius", name: "Sirius", kind: "star", ra: 6.7525, dec: -16.716, ly: 8.6, constellation: "Canis Major", line: "The brightest star in the night sky." },
   { id: "tau-ceti", name: "Tau Ceti", kind: "star", ra: 1.7345, dec: -15.937, ly: 11.9, constellation: "Cetus", line: "A quiet star much like the Sun." },
@@ -72,7 +72,7 @@ export const DESTINATIONS: Destination[] = [
   { id: "lmc", name: "The Large Magellanic Cloud", kind: "galaxy", ra: 5.3929, dec: -69.756, ly: 160000, constellation: "Dorado", line: "A small galaxy circling our own, seen from the southern hemisphere." },
   { id: "andromeda", name: "The Andromeda Galaxy", kind: "galaxy", ra: 0.7123, dec: 41.269, ly: 2.5e6, constellation: "Andromeda", line: "The nearest big galaxy." },
   { id: "triangulum", name: "The Triangulum Galaxy", kind: "galaxy", ra: 1.5641, dec: 30.6603, ly: 2.73e6, constellation: "Triangulum", line: "The third largest galaxy in our Local Group." },
-  { id: "sombrero", name: "The Sombrero Galaxy", kind: "galaxy", ra: 12.6665, dec: -11.6231, ly: 31e6, constellation: "Virgo", line: "Seen almost edge on, with a bright core and a dark band of dust." },
+  { id: "sombrero", name: "The Sombrero Galaxy", kind: "galaxy", ra: 12.6665, dec: -11.6231, ly: 30e6, constellation: "Virgo", line: "Seen almost edge on, with a bright core and a dark band of dust." },
 ];
 
 // No longer offered, but kept so that links to notes already sent this way still open.
