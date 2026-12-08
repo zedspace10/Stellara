@@ -36,6 +36,29 @@ export interface Pin {
 
 export const PINS: Pin[] = [
   {
+    id: "ngc-4394",
+    date: "2026-11-24",
+    title: "A bar of stars",
+    object: "NGC 4394",
+    ra: [12, 25, 56.3],
+    dec: [18, 12, 50],
+    mly: 55,
+    constellation: "Coma Berenices, Berenice's Hair",
+    image: {
+      src: "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/galaxies/spiral/Hubble_NGC4394_potm2611a.jpg?w=2048&h=2048&fit=clip",
+      alt: "A spiral galaxy seen from above, with a straight bar of stars running through its bright centre and spiral arms winding out around it.",
+      credit: "ESA/Hubble & NASA, E. Peng, D. Thilker and the MAUVE-HST Team",
+      licence: "CC BY 4.0",
+    },
+    source: { label: "NASA: Hubble's new view of NGC 4394 raises the bar", href: "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/" },
+    body: [
+      "NGC 4394 is a spiral galaxy about 55 million light years away. It is one of more than a thousand galaxies in the Virgo Cluster, the nearest cluster of galaxies to us. A straight band of stars, called a bar, runs through its centre, and its spiral arms wind out around it. Seen from above, our own Milky Way would probably look much like this.",
+      "Bars are common: roughly two in three nearby spiral galaxies have one. They may form when a disc of stars becomes unstable, or when it is nudged by a passing galaxy. Bars are more common now than they were several billion years ago, and some research suggests they do not last forever.",
+      "Hubble first photographed NGC 4394 about ten years ago, almost by chance, while it was studying the neighbouring galaxy Messier 85. This new picture adds observations from a programme working out how star formation comes to an end in galaxies crowded into clusters, by measuring the ages of their star clusters. NGC 4394 is one of 40 galaxies in that study.",
+      "Its light left about 55 million years ago, when the earliest ancestors of horses, no bigger than a small dog, lived in forests.",
+    ],
+  },
+  {
     id: "at2016blu",
     date: "2026-11-09",
     title: "A star with a hidden partner",
