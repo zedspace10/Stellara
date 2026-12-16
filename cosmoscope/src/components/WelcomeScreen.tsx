@@ -172,7 +172,7 @@ export default function WelcomeScreen({ onComplete }: WelcomeScreenProps) {
           className="mt-20 flex flex-col items-center"
         >
           <h1 className="m-0 font-serif text-[56px] md:text-[80px] leading-none pl-[0.26em]" style={{ color: "#E8ECF1", fontWeight: 400, letterSpacing: "0.26em" }}>
-            PALE
+            NOURI
           </h1>
           <p className="mt-5 mb-0 font-serif text-[20px] md:text-[22px]" style={{ color: "#A3AFBC" }}>
             See where you are in the universe.

@@ -447,7 +447,7 @@ export default function NotePage() {
   });
 
   useEffect(() => {
-    document.title = "Send a note | PALE";
+    document.title = "Send a note | Nouri";
     markSeen();
     const id = window.setInterval(() => markSeen(), 30000);
     const onHide = () => { if (document.visibilityState === "hidden") markSeen(); };

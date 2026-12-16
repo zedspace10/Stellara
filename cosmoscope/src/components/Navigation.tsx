@@ -55,7 +55,7 @@ function isActive(location: string, path: string) {
 }
 
 function Wordmark({ size = 20 }: { size?: number }) {
-  return <span className="font-serif" style={{ fontSize: size + 2, fontWeight: 500, letterSpacing: "0.26em", color: TEXT }}>PALE</span>;
+  return <span className="font-serif" style={{ fontSize: size + 2, fontWeight: 500, letterSpacing: "0.26em", color: TEXT }}>NOURI</span>;
 }
 
 function NewDot({ className = "" }: { className?: string }) {
@@ -130,7 +130,7 @@ export default function Navigation() {
           borderBottom: `1px solid ${RULE}`,
         }}
       >
-        <Link href="/" aria-label="PALE home" className="justify-self-start no-underline">
+        <Link href="/" aria-label="Nouri home" className="justify-self-start no-underline">
           <Wordmark />
         </Link>
 
@@ -231,7 +231,7 @@ export default function Navigation() {
           borderBottom: `1px solid ${RULE}`,
         }}
       >
-        <Link href="/" aria-label="PALE home" className="no-underline">
+        <Link href="/" aria-label="Nouri home" className="no-underline">
           <Wordmark size={18} />
         </Link>
         {APP_STORE_URL && (

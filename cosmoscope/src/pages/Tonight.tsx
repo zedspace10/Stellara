@@ -131,7 +131,7 @@ function showerReminder(s: ShowerTonight) {
   const end = start + 7 * 3600000;
   const stamp = (x: number) => new Date(x).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
   const text = [
-    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//PALE//Tonight//EN", "BEGIN:VEVENT",
+    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Nouri//Tonight//EN", "BEGIN:VEVENT",
     `UID:${s.name.toLowerCase()}-${peak.getUTCFullYear()}@pale`,
     `DTSTAMP:${stamp(Date.now())}`, `DTSTART:${stamp(start)}`, `DTEND:${stamp(end)}`,
     `SUMMARY:The ${s.name} meteor shower`,
@@ -181,7 +181,7 @@ export default function Tonight() {
   const [now, setNow] = useState(() => Date.now());
 
   useEffect(() => {
-    document.title = "Tonight | PALE";
+    document.title = "Tonight | Nouri";
     const id = setInterval(() => setNow(Date.now()), 10 * 60 * 1000);
     return () => clearInterval(id);
   }, []);

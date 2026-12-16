@@ -16,7 +16,7 @@ function P({ children }: { children: React.ReactNode }) {
 
 export default function Privacy() {
   useEffect(() => {
-    document.title = "Privacy | PALE";
+    document.title = "Privacy | Nouri";
   }, []);
 
   return (
@@ -26,11 +26,11 @@ export default function Privacy() {
         <p className="mt-2 mb-12 text-sm" style={{ color: "#7C8794" }}>Last updated: 22 November 2026</p>
 
         <P>
-          Stellara runs the PALE mobile app and the PALE website at stellaraspace.com. This page explains what
+          Stellara runs the Nouri mobile app and the Nouri website at stellaraspace.com. This page explains what
           information each of them handles.
         </P>
 
-        <Heading>The PALE app</Heading>
+        <Heading>The Nouri app</Heading>
         <P>
           The app does not collect personal data. Everything you enter, including your birthday, your notes
           and your location, is stored only on your device. Nothing is sent to us or to anyone else.
@@ -77,7 +77,7 @@ export default function Privacy() {
         </P>
 
         <div className="mt-16 pt-8 border-t" style={{ borderColor: "#1C2533" }}>
-          <Link href="/" className="text-sm no-underline" style={{ color: "#A3AFBC" }}>Back to PALE</Link>
+          <Link href="/" className="text-sm no-underline" style={{ color: "#A3AFBC" }}>Back to Nouri</Link>
         </div>
       </div>
     </div>

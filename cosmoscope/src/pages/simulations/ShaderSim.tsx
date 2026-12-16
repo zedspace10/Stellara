@@ -106,7 +106,7 @@ export default function ShaderSim({ title, phases, closing, fragment, bake, bake
 
   useEffect(() => { playingRef.current = isPlaying; }, [isPlaying]);
   useEffect(() => { speedRef.current = speed; }, [speed]);
-  useEffect(() => { document.title = `${title} | PALE`; }, [title]);
+  useEffect(() => { document.title = `${title} | Nouri`; }, [title]);
 
   useEffect(() => {
     const el = mountRef.current;

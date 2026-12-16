@@ -22,7 +22,7 @@ export default function Footer() {
             Hear when something is worth looking up for.
           </p>
           <p className="mt-2 mb-4 text-[15px]" style={{ color: "#A3AFBC" }}>
-            An occasional note about meteor showers, eclipses and new things on PALE.
+            An occasional note about meteor showers, eclipses and new things on Nouri.
           </p>
           <MailingListForm />
         </div>
@@ -37,7 +37,7 @@ export default function Footer() {
       </div>
 
       <div className="max-w-[1100px] mx-auto mt-12 pt-6 flex flex-col md:flex-row md:justify-between gap-2 text-[13px]" style={{ borderTop: "1px solid #141B26", color: "#7C8794" }}>
-        <p className="m-0">PALE is made by Stellara, a space education project in the UK. Free, with no ads.</p>
+        <p className="m-0">Nouri is made by Stellara, a space education project in the UK. Free, with no ads.</p>
         <a href={`mailto:${CONTACT_EMAIL}`} className="no-underline hover:text-white" style={{ color: "#7C8794" }}>{CONTACT_EMAIL}</a>
       </div>
     </footer>

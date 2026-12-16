@@ -549,7 +549,7 @@ export default function SolarSystem() {
   }, [triggerTransition]);
 
   useEffect(() => {
-    document.title = "PALE: see where you are in the universe";
+    document.title = "Nouri: see where you are in the universe";
     if (!webglSupported || !mountRef.current || !labelMountRef.current) return;
 
     // Setup Scene

@@ -17,7 +17,7 @@ function pageMeta(): Plugin {
       const pages = {
         ...PAGE_META,
         "/discoveries": {
-          title: `This week: ${LATEST_PIN.title} | PALE`,
+          title: `This week: ${LATEST_PIN.title} | Nouri`,
           description: firstSentence || PAGE_META["/discoveries"].description,
           image: LATEST_PIN.image.src,
           imageAlt: LATEST_PIN.image.alt,
@@ -28,7 +28,7 @@ function pageMeta(): Plugin {
         fileName: "page-meta.json",
         source: JSON.stringify({ site: SITE_META, pages }, null, 2),
       });
-      // The newest weekly picture, for the PALE app's Explore page. Only what the app shows.
+      // The newest weekly picture, for the Nouri app's Explore page. Only what the app shows.
       const p = LATEST_PIN;
       this.emitFile({
         type: "asset",

@@ -43,7 +43,7 @@ export const CATEGORIES: { kind: DestinationKind; label: string }[] = [
   { kind: "galaxy", label: "Galaxies" },
 ];
 
-// The same places, ids and order as the PALE app (constants/notes.ts), so a link from either opens
+// The same places, ids and order as the Nouri app (constants/notes.ts), so a link from either opens
 // the same journey. Planets move, so their direction and distance are worked out when sent.
 const planet = (id: string, name: string, line: string): Destination => ({
   id, name, kind: "planet", planet: id, ra: 0, dec: 0, ly: 0, constellation: "", line,
@@ -342,7 +342,7 @@ export function calendarFile(note: Note, m: Milestone, link: string) {
   return [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//PALE//Note//EN",
+    "PRODID:-//Nouri//Note//EN",
     "BEGIN:VEVENT",
     `UID:${note.sentAt}-${m.id}@pale`,
     `DTSTAMP:${stamp(Date.now())}`,

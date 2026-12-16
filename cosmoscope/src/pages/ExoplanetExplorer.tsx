@@ -148,7 +148,7 @@ function ActiveFilters({ filters, onChange }: { filters: Filters; onChange: (f: 
 
 export default function ExoplanetExplorer() {
   useEffect(() => {
-    document.title = "Other worlds | PALE";
+    document.title = "Other worlds | Nouri";
   }, []);
   const { planets, loading, error, progress, fromCache, fromFallback, cacheDate, statusMsg } = useExoplanets();
   const [showIntro, setShowIntro] = useState(true);

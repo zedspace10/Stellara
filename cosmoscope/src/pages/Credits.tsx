@@ -106,7 +106,7 @@ const GROUPS: { title: string; intro?: string; items: Source[] }[] = [
 
 export default function Credits() {
   useEffect(() => {
-    document.title = "Sources and credits | PALE";
+    document.title = "Sources and credits | Nouri";
   }, []);
 
   return (
@@ -114,8 +114,8 @@ export default function Credits() {
       <article className="max-w-[44rem] mx-auto px-5 md:px-0 pt-14 pb-12">
         <h1 className="m-0 text-[40px] md:text-[56px] leading-[1.05]" style={{ color: TEXT }}>Sources and credits</h1>
         <p className="mt-5 mb-0 text-[17px] leading-relaxed" style={{ color: BODY }}>
-          Everything in PALE that describes the real universe comes from published data. This is where each part comes
-          from, and the terms it is shared under. All the writing on PALE is our own.
+          Everything in Nouri that describes the real universe comes from published data. This is where each part comes
+          from, and the terms it is shared under. All the writing on Nouri is our own.
         </p>
 
         {GROUPS.map((g) => (

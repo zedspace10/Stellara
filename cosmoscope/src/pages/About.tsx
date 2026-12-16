@@ -19,16 +19,16 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 
 export default function About() {
   useEffect(() => {
-    document.title = "About | PALE";
+    document.title = "About | Nouri";
   }, []);
 
   return (
     <div className="min-h-screen pt-16" style={{ background: "#05070C" }}>
       <article className="max-w-[38rem] mx-auto px-5 md:px-0 pt-14 pb-10">
-        <h1 className="m-0 text-[40px] md:text-[56px] leading-[1.05]" style={{ color: TEXT }}>About PALE</h1>
+        <h1 className="m-0 text-[40px] md:text-[56px] leading-[1.05]" style={{ color: TEXT }}>About Nouri</h1>
         <p className="mt-6 mb-0 font-serif text-[22px] leading-snug" style={{ color: TEXT }}>
           Seeing how vast the universe is, and how small and rare our world is within it, can make a hard day feel a
-          little lighter. PALE is built around that idea.
+          little lighter. Nouri is built around that idea.
         </p>
 
         <Section title="What you can do here">
@@ -38,16 +38,16 @@ export default function About() {
             your sky tonight, or send a note out with the light leaving Earth and follow it to a star.{" "}
             {APP_STORE_URL ? (
               <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4" style={{ color: TINT }}>
-                The PALE app
+                The Nouri app
               </a>
-            ) : "The PALE app"}{" "}
+            ) : "The Nouri app"}{" "}
             brings the same calm space to your phone.
           </p>
         </Section>
 
         <Section title="How we make it">
           <p className="m-0">
-            PALE is free, with no ads, no premium tiers and no account to sign up for. Nothing you do here is tracked.
+            Nouri is free, with no ads, no premium tiers and no account to sign up for. Nothing you do here is tracked.
           </p>
           <p className="mt-4 mb-0">
             Every fact is checked against where it came from, and every source is listed on the{" "}
@@ -62,7 +62,7 @@ export default function About() {
 
         <Section title="Who makes it">
           <p className="m-0">
-            PALE is made by Stellara, a space education project based in the UK. The 3D universe is built with Three.js,
+            Nouri is made by Stellara, a space education project based in the UK. The 3D universe is built with Three.js,
             and imagery comes from NASA, ESA and the Canadian Space Agency.
           </p>
           <p className="m-0 text-[14px] leading-relaxed" style={{ color: MUTED }}>

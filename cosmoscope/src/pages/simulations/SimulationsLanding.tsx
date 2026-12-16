@@ -35,7 +35,7 @@ const SIMS = [
 
 export default function SimulationsLanding() {
   useEffect(() => {
-    document.title = "Simulations | PALE";
+    document.title = "Simulations | Nouri";
   }, []);
 
   return (

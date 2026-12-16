@@ -330,7 +330,7 @@ export default function ScaleOfUniverse() {
   const [touched, setTouched] = useState(false);
 
   useEffect(() => {
-    document.title = "Scale of the universe | PALE";
+    document.title = "Scale of the universe | Nouri";
   }, []);
 
   const zoomBy = useCallback((dz: number) => {

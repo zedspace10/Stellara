@@ -9,7 +9,7 @@ export interface PageMeta {
 }
 
 export const SITE_META: PageMeta = {
-  title: "PALE: see where you are in the universe",
+  title: "Nouri: see where you are in the universe",
   description:
     "A 3D map of the universe, what is in your sky tonight, and notes that travel at the speed of light.",
 };
@@ -17,55 +17,55 @@ export const SITE_META: PageMeta = {
 export const PAGE_META: Record<string, PageMeta> = {
   "/": SITE_META,
   "/note": {
-    title: "Send a note | PALE",
-    description: "Write a line and send it towards a star. PALE follows it at the speed of light.",
+    title: "Send a note | Nouri",
+    description: "Write a line and send it towards a star. Nouri follows it at the speed of light.",
   },
   "/discoveries": {
-    title: "This week in the universe | PALE",
+    title: "This week in the universe | Nouri",
     description: "New pictures from Hubble, Webb and other telescopes, each placed where it really is.",
   },
   "/tonight": {
-    title: "Tonight | PALE",
+    title: "Tonight | Nouri",
     description: "The Moon, the planets and what else is in your sky tonight.",
   },
   "/scale": {
-    title: "Scale of the universe | PALE",
+    title: "Scale of the universe | Nouri",
     description: "Zoom from the Planck length out to the whole observable universe.",
   },
   "/simulations": {
-    title: "Simulations | PALE",
+    title: "Simulations | Nouri",
     description: "The Big Bang, the birth of stars, a black hole and the making of Earth, step by step.",
   },
   "/simulations/big-bang": {
-    title: "The Big Bang | PALE",
+    title: "The Big Bang | Nouri",
     description: "The first moments of the universe, step by step.",
   },
   "/simulations/earth": {
-    title: "The story of Earth | PALE",
+    title: "The story of Earth | Nouri",
     description: "From a cloud of dust to a world with oceans, step by step.",
   },
   "/simulations/star-birth": {
-    title: "Birth of a star | PALE",
+    title: "Birth of a star | Nouri",
     description: "A cloud of gas collapses and a star switches on, step by step.",
   },
   "/simulations/black-hole": {
-    title: "Black holes | PALE",
+    title: "Black holes | Nouri",
     description: "How a black hole bends light and time around it.",
   },
   "/exoplanets": {
-    title: "Other worlds | PALE",
+    title: "Other worlds | Nouri",
     description: "More than 6,000 planets found around other stars.",
   },
   "/about": {
-    title: "About PALE",
-    description: "What PALE is, who makes it, and where the science comes from.",
+    title: "About Nouri",
+    description: "What Nouri is, who makes it, and where the science comes from.",
   },
   "/credits": {
-    title: "Sources and credits | PALE",
-    description: "Where every fact, image and dataset on PALE comes from.",
+    title: "Sources and credits | Nouri",
+    description: "Where every fact, image and dataset on Nouri comes from.",
   },
   "/privacy": {
-    title: "Privacy | PALE",
-    description: "PALE collects no personal data.",
+    title: "Privacy | Nouri",
+    description: "Nouri collects no personal data.",
   },
 };

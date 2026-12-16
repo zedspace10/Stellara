@@ -110,7 +110,7 @@ app.get('/data/exoplanets/count', async (req, res) => {
   }
 });
 
-// The newest weekly picture, read by the PALE app. Any app or page may read it, and it is
+// The newest weekly picture, read by the Nouri app. Any app or page may read it, and it is
 // checked again within the hour so a new week arrives promptly.
 app.get('/this-week.json', (req, res) => {
   res.set('Access-Control-Allow-Origin', '*');
@@ -146,7 +146,7 @@ function pageFor(req) {
   html = set(html, 'property', 'og:title', page.title);
   html = set(html, 'property', 'og:description', page.description);
   html = set(html, 'property', 'og:image', image);
-  html = set(html, 'property', 'og:image:alt', page.imageAlt || 'PALE. A single pale blue dot among the stars.');
+  html = set(html, 'property', 'og:image:alt', page.imageAlt || 'Nouri. A single pale blue dot among the stars.');
   html = set(html, 'name', 'twitter:title', page.title);
   html = set(html, 'name', 'twitter:description', page.description);
   html = set(html, 'name', 'twitter:image', image);

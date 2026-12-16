@@ -88,7 +88,7 @@ function PinArticle({ pin, latest }: { pin: Pin; latest: boolean }) {
 
 export default function Discoveries() {
   useEffect(() => {
-    document.title = "This week in the universe | PALE";
+    document.title = "This week in the universe | Nouri";
   }, []);
   const pins = [...PINS].sort((a, b) => b.date.localeCompare(a.date));
 

@@ -2,7 +2,7 @@
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
 
-/* PALE typefaces, served from this site (SIL Open Font License, see /fonts). */
+/* Nouri typefaces, served from this site (SIL Open Font License, see /fonts). */
 @font-face {
   font-family: "Newsreader";
   src: url("/fonts/newsreader.woff2") format("woff2");

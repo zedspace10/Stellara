@@ -1,4 +1,4 @@
-// The one page header used across PALE, so every page opens the same way.
+// The one page header used across Nouri, so every page opens the same way.
 export default function PageHeader({ title, lede, children }: { title: string; lede?: string; children?: React.ReactNode }) {
   return (
     <header className="max-w-[1100px] mx-auto px-5 md:px-8 pt-14 pb-10">

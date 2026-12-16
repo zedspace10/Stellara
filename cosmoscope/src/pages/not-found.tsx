@@ -3,7 +3,7 @@ import { Link } from "wouter";
 
 export default function NotFound() {
   useEffect(() => {
-    document.title = "Lost in space | PALE";
+    document.title = "Lost in space | Nouri";
   }, []);
 
   return (
