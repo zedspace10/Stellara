@@ -36,6 +36,30 @@ export interface Pin {
 
 export const PINS: Pin[] = [
   {
+    id: "ngc-602",
+    date: "2026-12-18",
+    title: "Young stars hidden in the dust",
+    object: "NGC 602 in N90",
+    ra: [1, 29, 32.1],
+    dec: [-73, 33, 38],
+    mly: 0.2,
+    constellation: "Hydrus, the Little Water Snake",
+    image: {
+      src: "https://cdn.esawebb.org/archives/images/screen/potm2612a.jpg",
+      alt: "Glowing red dust filling most of the picture, crossed by dark blue ridges with green edges, a pair of bright white stars above the centre and a small golden orange glow to the right of centre.",
+      credit: "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota",
+      licence: "CC BY 4.0",
+    },
+    source: { label: "ESA/Webb: Bringing hidden stars to light", href: "https://esawebb.org/images/potm2612a/" },
+    body: [
+      "NGC 602 is a young star cluster in the Small Magellanic Cloud, a small galaxy that orbits our own, about 200,000 light years away. It sits inside N90, a bubble of glowing gas about 100 light years across that its hottest stars have cleared out. Its stars began forming about 8 million years ago.",
+      "This is Webb's mid infrared view, taken with its MIRI instrument. In visible and near infrared pictures the bright massive stars stand out most, but at these longer wavelengths the dust glows instead, showing very young stars still buried in the clouds. Purple and green show carbon molecules in the dust, blue shows silicate dust, and red shows the longest wavelengths. The orange smudge right of centre, about 8 light years across, may be a new cluster still taking shape.",
+      "Astronomers took it to find these hidden young stars and to learn how massive stars set off new star formation around them and affect the discs where planets form. The Small Magellanic Cloud holds fewer heavy elements than the Milky Way, much like galaxies in the early universe.",
+      "Its light left about 200,000 years ago, when our own species had only recently appeared in Africa.",
+    ],
+    simulation: { id: "star-birth", label: "See how a star is born" },
+  },
+  {
     id: "at2016blu",
     date: "2026-11-09",
     title: "A star with a hidden partner",
