@@ -54,7 +54,7 @@ export default function PaleBlueDotSequence({ onComplete, onStart }: PaleBlueDot
               transition={{ delay: 2, duration: 2 }}
               className="mt-12 flex flex-col items-center"
             >
-              <div className="rounded-full mb-12" style={{ width: 5, height: 5, background: "#C6DCF5" }} />
+              <div className="rounded-full mb-12" style={{ width: 5, height: 5, background: "#FFFFFF" }} />
               <button
                 onClick={onComplete}
                 className="rounded-md px-5 py-2 text-[15px] font-medium transition-colors hover:bg-white/5"

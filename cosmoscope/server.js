@@ -153,7 +153,7 @@ function pageFor(req) {
   const p = req.path.replace(/\/+$/, '') || '/';
   const page = meta.pages[p] || meta.site;
   if (!shell || !page) return shell;
-  const image = page.image || `${ORIGIN}/opengraph.jpg`;
+  const image = page.image || `${ORIGIN}/opengraph.jpg?v=2`;
   const set = (html, attr, name, value) =>
     html.replace(new RegExp(`(<meta ${attr}="${name}" content=")[^"]*(")`), `$1${esc(value)}$2`);
   let html = shell.replace(/<title>[^<]*<\/title>/, `<title>${esc(page.title)}</title>`);
@@ -161,7 +161,7 @@ function pageFor(req) {
   html = set(html, 'property', 'og:title', page.title);
   html = set(html, 'property', 'og:description', page.description);
   html = set(html, 'property', 'og:image', image);
-  html = set(html, 'property', 'og:image:alt', page.imageAlt || 'Nouri. A single pale blue dot among the stars.');
+  html = set(html, 'property', 'og:image:alt', page.imageAlt || 'Nouri. A single white point of light among the stars, marked You are here.');
   html = set(html, 'name', 'twitter:title', page.title);
   html = set(html, 'name', 'twitter:description', page.description);
   html = set(html, 'name', 'twitter:image', image);

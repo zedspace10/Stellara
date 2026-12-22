@@ -1,15 +1,15 @@
 <svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-  <!-- The pale blue dot: Earth as one point of light, the same as the Nouri app icon. -->
+  <!-- One white point of light: where you are, the same as the Nouri app icon. -->
   <defs>
     <radialGradient id="halo" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#3D8BFF" stop-opacity="0.55"/>
-      <stop offset="0.45" stop-color="#1B4FA8" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#05070C" stop-opacity="0"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="dot" cx="45%" cy="42%" r="60%">
-      <stop offset="0" stop-color="#F2F8FF"/>
-      <stop offset="0.7" stop-color="#CFE6FF"/>
-      <stop offset="1" stop-color="#9CCBFF"/>
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.7" stop-color="#FAFAFA"/>
+      <stop offset="1" stop-color="#E4E4E4"/>
     </radialGradient>
   </defs>
   <rect width="512" height="512" rx="112" fill="#05070C"/>

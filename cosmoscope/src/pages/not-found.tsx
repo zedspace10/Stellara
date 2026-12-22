@@ -12,7 +12,7 @@ export default function NotFound() {
         <div
           aria-hidden="true"
           className="mx-auto mb-8 rounded-full"
-          style={{ width: 4, height: 4, background: "#BFD6F0" }}
+          style={{ width: 4, height: 4, background: "#FFFFFF" }}
         />
         <h1 className="m-0 text-[40px] leading-tight" style={{ color: "#E8ECF1" }}>
           Page not found

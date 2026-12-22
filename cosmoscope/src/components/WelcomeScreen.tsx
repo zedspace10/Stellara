@@ -153,7 +153,7 @@ export default function WelcomeScreen({ onComplete }: WelcomeScreenProps) {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.4, duration: 1.6 }}
           className="block rounded-full"
-          style={{ width: 5, height: 5, background: "#C6DCF5" }}
+          style={{ width: 5, height: 5, background: "#FFFFFF" }}
         />
         <motion.p
           initial={{ opacity: 0 }}
@@ -162,7 +162,7 @@ export default function WelcomeScreen({ onComplete }: WelcomeScreenProps) {
           className="mt-4 mb-0 text-[14px]"
           style={{ color: "#8E9AA8" }}
         >
-          Earth, seen from six billion kilometres away
+          You are here
         </motion.p>
 
         <motion.div
