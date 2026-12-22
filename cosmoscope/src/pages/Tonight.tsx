@@ -37,10 +37,23 @@ function formatDay(t: number, withTime = false) {
 }
 
 function daysUntil(t: number, now: number) {
-  const d = Math.round((t - now) / 86400000);
+  // Counted in calendar days, not in blocks of 24 hours, so it always agrees with the date shown.
+  const midnight = (ms: number) => new Date(ms).setHours(0, 0, 0, 0);
+  const d = Math.round((midnight(t) - midnight(now)) / 86400000);
   if (d <= 0) return "today";
   if (d === 1) return "tomorrow";
   return `in ${d} days`;
+}
+
+// Our working is good to a minute or two, so the time is given to the nearest quarter of an hour.
+function aroundTime(t: number) {
+  const quarter = 15 * 60000;
+  return new Date(Math.round(t / quarter) * quarter).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
+}
+
+// A meteor shower peaks for a whole night, so it is only past once that date is over.
+function peakIsPast(t: number, now: number) {
+  return new Date(t).setHours(23, 59, 59, 999) < now;
 }
 
 function MoonDisc({ fraction, size = 120 }: { fraction: number; size?: number }) {
@@ -251,7 +264,7 @@ export default function Tonight() {
             <div className="min-w-0 flex-1">
               <p className="m-0 font-serif text-[26px] leading-tight">{m.name}, {m.illumination}% lit</p>
               <p className="mt-2 mb-0 text-[15px] leading-relaxed" style={{ color: C.muted }}>
-                Full Moon {formatDay(m.nextFull)} ({daysUntil(m.nextFull, now)}).
+                Full Moon {formatDay(m.nextFull)}, around {aroundTime(m.nextFull)} ({daysUntil(m.nextFull, now)}).
                 <br />
                 New Moon {formatDay(m.nextNew)} ({daysUntil(m.nextNew, now)}).
               </p>
@@ -305,9 +318,9 @@ export default function Tonight() {
                   {s.activeNow && <span className="ml-2 text-[14px]" style={{ color: C.tint }}>active now</span>}
                 </dt>
                 <dd className="m-0 mt-0.5 text-[14px] leading-relaxed" style={{ color: C.muted }}>
-                  {s.activeNow && s.peakTime < now ? "Peaked around " : "Peaks around "}
+                  {peakIsPast(s.peakTime, now) ? "Peaked around " : "Peaks around "}
                   {new Date(s.peakTime).toLocaleDateString("en-GB", { day: "numeric", month: "long" })}
-                  {s.peakTime > now ? ` (${daysUntil(s.peakTime, now)})` : ""}. Up to about {s.rate} an hour in a dark sky, coming from {s.radiant}.{s.note ? ` ${s.note}` : ""}
+                  {peakIsPast(s.peakTime, now) ? "" : ` (${daysUntil(s.peakTime, now)})`}. Up to about {s.rate} an hour in a dark sky, coming from {s.radiant}.{s.note ? ` ${s.note}` : ""}
                   {s.peakTime > now && (
                     <>
                       {" "}

@@ -22,14 +22,13 @@ interface Place {
   tab?: "md" | "xl";
 }
 
-// Every place on the site, in the order they appear. The universe first, then Notes, then the blog.
+// Every place on the site, in the order they appear. The universe first, then Notes.
 const PLACES: Place[] = [
   { path: "/", label: "Universe", tab: "md" },
   { path: "/note", label: "Notes", tab: "md" },
   { path: "/discoveries", label: "This week", long: "This week in the universe", blurb: "New pictures from Hubble, Webb and more", tab: "xl" },
   { path: "/tonight", label: "Tonight", tab: "md" },
   { path: "/scale", label: "Scale", long: "Scale of the universe", blurb: "Zoom from the Planck length out to the whole universe" },
-  { path: "/simulations", label: "Simulations", blurb: "The biggest events in the universe, step by step" },
   { path: "/exoplanets", label: "Other worlds", blurb: "More than 6,000 planets around other stars", tab: "xl" },
 ];
 // Quieter links, at the bottom of the menus.

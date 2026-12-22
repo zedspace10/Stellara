@@ -32,26 +32,6 @@ export const PAGE_META: Record<string, PageMeta> = {
     title: "Scale of the universe | Nouri",
     description: "Zoom from the Planck length out to the whole observable universe.",
   },
-  "/simulations": {
-    title: "Simulations | Nouri",
-    description: "The Big Bang, the birth of stars, a black hole and the making of Earth, step by step.",
-  },
-  "/simulations/big-bang": {
-    title: "The Big Bang | Nouri",
-    description: "The first moments of the universe, step by step.",
-  },
-  "/simulations/earth": {
-    title: "The story of Earth | Nouri",
-    description: "From a cloud of dust to a world with oceans, step by step.",
-  },
-  "/simulations/star-birth": {
-    title: "Birth of a star | Nouri",
-    description: "A cloud of gas collapses and a star switches on, step by step.",
-  },
-  "/simulations/black-hole": {
-    title: "Black holes | Nouri",
-    description: "How a black hole bends light and time around it.",
-  },
   "/exoplanets": {
     title: "Other worlds | Nouri",
     description: "More than 6,000 planets found around other stars.",
@@ -69,3 +49,26 @@ export const PAGE_META: Record<string, PageMeta> = {
     description: "Nouri collects no personal data.",
   },
 };
+
+// Pages that have been retired, and where their old links now go. The site and the server both
+// use this list. "/*" at the end covers everything underneath.
+export const RETIRED: [string, string][] = [
+  ["/simulations", "/"],
+  ["/simulations/*", "/"],
+  ["/universe", "/"],
+  ["/apod", "/discoveries"],
+  ["/blog", "/discoveries"],
+  ["/blog/*", "/discoveries"],
+  ["/constellations", "/tonight"],
+  ["/galaxy", "/"],
+  ["/explore", "/"],
+  ["/observatory", "/tonight"],
+  ["/history", "/tonight"],
+  ["/discover", "/tonight"],
+  ["/news", "/tonight"],
+  ["/launches", "/tonight"],
+  ["/blackholes", "/"],
+  ["/build-universe", "/"],
+  ["/education", "/"],
+  ["/glossary", "/"],
+];

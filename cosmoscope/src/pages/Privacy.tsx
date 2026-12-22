@@ -23,7 +23,7 @@ export default function Privacy() {
     <div className="min-h-screen px-6 pt-28 pb-20" style={{ background: "#05070C", color: "#E8ECF1" }}>
       <div className="max-w-2xl mx-auto">
         <h1 className="m-0 text-[40px] md:text-[56px] leading-[1.05]">Privacy policy</h1>
-        <p className="mt-2 mb-12 text-sm" style={{ color: "#7C8794" }}>Last updated: 22 November 2026</p>
+        <p className="mt-2 mb-12 text-sm" style={{ color: "#7C8794" }}>Last updated: 22 December 2026</p>
 
         <P>
           Stellara runs the Nouri mobile app and the Nouri website at stellaraspace.com. This page explains what
@@ -40,8 +40,13 @@ export default function Privacy() {
           your device and never leaves it.
         </P>
         <P>
-          To show this week's picture on its Explore page, the app downloads it from our site and from NASA or ESA,
-          about once a day. Nothing about you is sent with that request.
+          To show this week's picture on its Explore page, the app checks our site for a new one, at most every six
+          hours, and loads the picture from NASA or ESA. If you turn on the reminder for new pictures, it also checks
+          in the background. Nothing about you is sent with these requests.
+        </P>
+        <P>
+          If you choose to send a note as real light, the app asks for permission to use the camera. It needs this only
+          to switch on your phone's torch. It never takes photos or video.
         </P>
 
         <Heading>The website</Heading>
@@ -68,6 +73,10 @@ export default function Privacy() {
           If you choose to join our mailing list, we store your email address with Mailchimp, which we use to send
           occasional emails. We only use it for that. Every email has an unsubscribe link, or you can ask us to
           remove you at any time.
+        </P>
+        <P>
+          To stop automated sign ups, our server remembers the IP address that used the form for up to an hour, then
+          forgets it.
         </P>
 
         <Heading>Contact</Heading>

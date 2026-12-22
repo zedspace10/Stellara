@@ -3,6 +3,7 @@ import { lazy, Suspense, useState, type ComponentType } from "react";
 
 import Navigation from "@/components/Navigation";
 import StarField from "@/components/StarField";
+import { RETIRED } from "@/data/pageMeta";
 
 // Each page is loaded only when someone opens it, so the first visit downloads far less.
 // If a page fails to load because the site was updated while it was open, reload once to fetch
@@ -31,40 +32,11 @@ const SolarSystem = page(() => import("@/pages/SolarSystem"));
 const Tonight = page(() => import("@/pages/Tonight"));
 const ScaleOfUniverse = page(() => import("@/pages/ScaleOfUniverse"));
 const ExoplanetExplorer = page(() => import("@/pages/ExoplanetExplorer"));
-const SimulationsLanding = page(() => import("@/pages/simulations/SimulationsLanding"));
-const BigBangSim = page(() => import("@/pages/simulations/BigBangSim"));
-const EarthSim = page(() => import("@/pages/simulations/EarthSim"));
-const StarBirthSim = page(() => import("@/pages/simulations/StarBirthSim"));
-const BlackHoleSim = page(() => import("@/pages/simulations/BlackHoleSim"));
 const About = page(() => import("@/pages/About"));
 const Discoveries = page(() => import("@/pages/Discoveries"));
 const Credits = page(() => import("@/pages/Credits"));
 const NotePage = page(() => import("@/pages/Note"));
 const Privacy = page(() => import("@/pages/Privacy"));
-
-// Pages that have been retired, and where their old links now go.
-const RETIRED: [string, string][] = [
-  ["/universe", "/"],
-  ["/apod", "/discoveries"],
-  ["/blog", "/discoveries"],
-  ["/blog/*", "/discoveries"],
-  ["/constellations", "/tonight"],
-  ["/galaxy", "/"],
-  ["/explore", "/"],
-  ["/observatory", "/tonight"],
-  ["/history", "/tonight"],
-  ["/discover", "/tonight"],
-  ["/news", "/tonight"],
-  ["/launches", "/tonight"],
-  ["/blackholes", "/simulations/black-hole"],
-  ["/simulations/milky-way-birth", "/simulations"],
-  ["/simulations/star-death", "/simulations"],
-  ["/simulations/solar-system-formation", "/simulations"],
-  ["/simulations/inside-black-hole", "/simulations/black-hole"],
-  ["/build-universe", "/simulations"],
-  ["/education", "/"],
-  ["/glossary", "/"],
-];
 
 // Shown for the moment a page takes to arrive: the same dark sky, nothing else.
 function Loading() {
@@ -79,11 +51,6 @@ function Router() {
           <Route path="/tonight" component={Tonight} />
           <Route path="/scale" component={ScaleOfUniverse} />
           <Route path="/exoplanets" component={ExoplanetExplorer} />
-          <Route path="/simulations" component={SimulationsLanding} />
-          <Route path="/simulations/big-bang" component={BigBangSim} />
-          <Route path="/simulations/earth" component={EarthSim} />
-          <Route path="/simulations/star-birth" component={StarBirthSim} />
-          <Route path="/simulations/black-hole" component={BlackHoleSim} />
           <Route path="/note" component={NotePage} />
           <Route path="/discoveries" component={Discoveries} />
           <Route path="/about" component={About} />

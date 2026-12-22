@@ -73,11 +73,6 @@ function PinArticle({ pin, latest }: { pin: Pin; latest: boolean }) {
         <Link href={`/?pin=${pin.id}`} className="rounded-md px-4 py-2 text-[15px] no-underline" style={{ background: TEXT, color: "#05070C" }}>
           See where it is
         </Link>
-        {pin.simulation && (
-          <Link href={`/simulations/${pin.simulation.id}`} className="rounded-md px-4 py-2 text-[15px] no-underline" style={{ border: "1px solid #2A3546", color: TEXT }}>
-            {pin.simulation.label}
-          </Link>
-        )}
         <a href={pin.source.href} target="_blank" rel="noopener noreferrer" className="px-1 py-2 text-[15px] underline underline-offset-4" style={{ color: TINT }}>
           {pin.source.label}
         </a>

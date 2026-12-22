@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import path from "path";
 import type { Plugin } from "vite";
-import { PAGE_META, SITE_META } from "./src/data/pageMeta";
+import { PAGE_META, RETIRED, SITE_META } from "./src/data/pageMeta";
 import { LATEST_PIN, pinDistance } from "./src/data/pins";
 
 // Writes page-meta.json next to the site, so the server can give each shared link its own title,
@@ -26,7 +26,7 @@ function pageMeta(): Plugin {
       this.emitFile({
         type: "asset",
         fileName: "page-meta.json",
-        source: JSON.stringify({ site: SITE_META, pages }, null, 2),
+        source: JSON.stringify({ site: SITE_META, pages, retired: RETIRED }, null, 2),
       });
       // The newest weekly picture, for the Nouri app's Explore page. Only what the app shows.
       const p = LATEST_PIN;

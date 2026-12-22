@@ -2432,7 +2432,7 @@ export default function SolarSystem() {
           .pale-dock { bottom: 1.5rem; }
           .pale-above-dock { bottom: calc(1.5rem + var(--dock-h) + 0.75rem); }
         }
-        @media (min-width: 1024px) { .pale-lg-free { bottom: var(--lg-bottom); } }
+        @media (min-width: 1280px) { .pale-lg-free { bottom: var(--lg-bottom); } }
       `}</style>
       <div ref={mountRef} className="absolute inset-0 z-0" />
       <div ref={labelMountRef} className="absolute inset-0 z-10 pointer-events-none" />
@@ -2455,7 +2455,7 @@ export default function SolarSystem() {
       {screenshotMode && (
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-50">
           <Button variant="outline" onClick={() => setScreenshotMode(false)} className="border-white/20" style={{ background: "#0A0F17" }}>
-            Exit screenshot mode
+            Show controls
           </Button>
         </div>
       )}
@@ -2770,23 +2770,23 @@ export default function SolarSystem() {
       
       {/* Controls Overlay */}
       {!screenshotMode && (
-        <Card ref={dockRef} className="absolute pale-dock left-1/2 -translate-x-1/2 w-[95%] max-w-3xl rounded-xl p-3.5 z-20 shadow-none flex flex-col gap-4" style={{ background: "#0A0F17", border: "1px solid #1C2533" }}>
+        <Card ref={dockRef} className="absolute pale-dock left-1/2 -translate-x-1/2 w-[95%] md:w-max md:max-w-[calc(100%-2rem)] rounded-xl px-2.5 py-2 z-20 shadow-none" style={{ background: "#0A0F17", border: "1px solid #1C2533" }}>
         <div className="flex items-center justify-between gap-4 flex-wrap">
           
           {zoomLevel === 1 && (
-            <div className="flex items-center gap-2 w-full justify-between flex-wrap">
-              <div className="flex items-center gap-2">
+            <div className="flex items-center gap-x-5 gap-y-2 w-full justify-between flex-wrap lg:flex-nowrap">
+              <div className="flex items-center gap-2 max-md:w-full">
                 <Button 
                   variant="outline" 
                   size="sm" 
                   onClick={() => setIsPaused(!isPaused)}
-                  className="w-20"
+                  className="w-[4.5rem] max-md:w-[3.75rem] max-md:px-1 shrink-0"
                 >
                   {isPaused ? "Resume" : "Pause"}
                 </Button>
-                <div className="flex items-center gap-2 flex-wrap">
-                  <div className="min-w-[9.5rem]" aria-live="polite">
-                    <div className="text-sm font-semibold text-white tabular-nums">
+                <div className="flex items-center gap-2 max-md:flex-1 max-md:gap-1.5 min-w-0">
+                  <div className="md:min-w-[8.75rem] max-md:flex-1 min-w-0 whitespace-nowrap" aria-live="polite">
+                    <div className="text-[13px] md:text-sm font-semibold text-white tabular-nums">
                       {new Date(simTime).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}
                       {rateIndex <= 1 && (
                         <span className="ml-1.5 font-normal text-white/60">
@@ -2794,7 +2794,7 @@ export default function SolarSystem() {
                         </span>
                       )}
                     </div>
-                    <div className="text-[11px] text-white/50">
+                    <div className="text-[10px] md:text-[11px] text-white/50">
                       {rateIndex === 0
                         ? (Math.abs(simTime - Date.now()) < 3600000 ? 'Right now, at real speed' : 'Real positions on this date')
                         : 'Real positions on this date'}
@@ -2805,18 +2805,18 @@ export default function SolarSystem() {
                     id="time-rate"
                     value={rateIndex}
                     onChange={(e) => setRateIndex(Number(e.target.value))}
-                    className="h-8 rounded-md bg-black/50 border border-white/15 px-2 text-xs text-white"
+                    className="h-8 rounded-md bg-black/50 border border-white/15 px-2 max-md:px-1 max-md:w-[5.75rem] text-xs text-white"
                   >
                     {TIME_RATES.map((r, i) => (
                       <option key={r.label} value={i}>{r.label}</option>
                     ))}
                   </select>
-                  <Button variant="outline" size="sm" onClick={jumpToNow}>
+                  <Button variant="outline" size="sm" onClick={jumpToNow} className="max-md:px-2 shrink-0">
                     Now
                   </Button>
                 </div>
               </div>
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-3 max-md:w-full max-md:justify-between">
                 <label className="text-xs text-white flex items-center gap-1 cursor-pointer hover:text-[#A9C3E0] transition-colors">
                   <input type="checkbox" checked={showComets} onChange={(e) => setShowComets(e.target.checked)} className="rounded bg-black/50 border-white/20" /> Comets
                 </label>
@@ -2835,7 +2835,7 @@ export default function SolarSystem() {
                   {isEdgeOn ? "Face on view" : "Edge on view"}
                 </Button>
               </div>
-              <div className="flex gap-2">
+              <div className="flex gap-2 max-md:contents">
                 <Button variant="secondary" size="sm" onClick={handleRandomExplore} className="gap-2">
                   Fly somewhere
                 </Button>
@@ -2939,7 +2939,7 @@ export default function SolarSystem() {
               style={{ background: 'rgba(10,15,23,0.82)', border: '1px solid rgba(243,221,176,0.35)', color: '#E8ECF1' }}
             >
               <span className="w-2 h-2 rounded-full shrink-0" style={{ background: '#F3DDB0', boxShadow: '0 0 8px 2px rgba(243,221,176,0.6)' }} />
-              <span className="shrink-0" style={{ color: '#F3DDB0' }}>{isThisWeek(LATEST_PIN) ? 'New this week' : 'Latest'}</span>
+              <span className="shrink-0" style={{ color: '#F3DDB0' }}>{isThisWeek(LATEST_PIN) ? <>New<span className="hidden md:inline"> this week</span></> : 'Latest'}</span>
               {/* On a phone the corner menu sits to the right, so the badge keeps to the short name. */}
               <span className="truncate min-w-0">
                 {LATEST_PIN.object.replace(SHORT_NAME_TAIL, '')}

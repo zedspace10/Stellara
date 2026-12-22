@@ -34,7 +34,7 @@ export default function About() {
         <Section title="What you can do here">
           <p className="m-0">
             Fly through the Solar System in 3D, with every planet where it really is today. Zoom from the smallest length
-            physics can describe out to the edge of the observable universe. Watch a star being born. Find out what is in
+            physics can describe out to the edge of the observable universe. Find out what is in
             your sky tonight, or send a note out with the light leaving Earth and follow it to a star.{" "}
             {APP_STORE_URL ? (
               <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4" style={{ color: TINT }}>

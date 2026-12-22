@@ -30,11 +30,55 @@ export interface Pin {
   source: { label: string; href: string };
   body: string[];
   reflection?: string;
-  /** A simulation that explains what is happening here, if there is one. */
-  simulation?: { id: string; label: string };
 }
 
 export const PINS: Pin[] = [
+  {
+    id: "ngc-602",
+    date: "2026-12-18",
+    title: "Young stars hidden in the dust",
+    object: "NGC 602 in N90",
+    ra: [1, 29, 32.1],
+    dec: [-73, 33, 38],
+    mly: 0.2,
+    constellation: "Hydrus, the Little Water Snake",
+    image: {
+      src: "https://cdn.esawebb.org/archives/images/screen/potm2612a.jpg",
+      alt: "Glowing red dust filling most of the picture, crossed by dark blue ridges with green edges, a pair of bright white stars above the centre and a small golden orange glow to the right of centre.",
+      credit: "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota",
+      licence: "CC BY 4.0",
+    },
+    source: { label: "ESA/Webb: Bringing hidden stars to light", href: "https://esawebb.org/images/potm2612a/" },
+    body: [
+      "NGC 602 is a young star cluster in the Small Magellanic Cloud, a small galaxy that orbits our own, about 200,000 light years away. It sits inside N90, a bubble of glowing gas about 100 light years across that its hottest stars have cleared out. ESA says star formation here probably began about 8 million years ago, when two shells of gas ran into each other. The first stars lit up 4 to 5 million years ago.",
+      "This is Webb's mid infrared view, taken with its MIRI instrument. In visible and near infrared pictures the bright massive stars stand out most, but at these longer wavelengths the dust glows instead, showing very young stars still buried in the clouds. Purple and green show carbon molecules in the dust, blue shows silicate dust, and red shows the longest wavelengths. The orange smudge right of centre, about 8 light years across, may be a new cluster still taking shape.",
+      "Astronomers took it to find these hidden young stars and to learn how massive stars set off new star formation around them and affect the discs where planets form. The Small Magellanic Cloud holds fewer heavy elements than the Milky Way, much like galaxies in the early universe.",
+      "Its light left about 200,000 years ago, when our own species was still young.",
+    ],
+  },
+  {
+    id: "ngc-4394",
+    date: "2026-11-24",
+    title: "A bar of stars",
+    object: "NGC 4394",
+    ra: [12, 25, 56.3],
+    dec: [18, 12, 50],
+    mly: 55,
+    constellation: "Coma Berenices, Berenice's Hair",
+    image: {
+      src: "https://assets.science.nasa.gov/content/dam/science/missions/hubble/galaxies/spiral/Hubble_NGC4394_potm2611a.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      alt: "A spiral galaxy seen from above, with a straight bar of stars running through its bright centre and spiral arms winding out around it.",
+      credit: "ESA/Hubble & NASA, E. Peng, D. Thilker and the MAUVE-HST Team",
+      licence: "CC BY 4.0",
+    },
+    source: { label: "NASA: Hubble's new view of NGC 4394 raises the bar", href: "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/" },
+    body: [
+      "NGC 4394 is a spiral galaxy about 55 million light years away. It is one of more than a thousand galaxies in the Virgo Cluster, the nearest cluster of galaxies to us. A straight band of stars, called a bar, runs through its centre, and its spiral arms wind out around it. Seen from above, our own Milky Way would probably look much like this.",
+      "Bars are common: roughly two in three nearby spiral galaxies have one. They may form when a disc of stars becomes unstable, or when it is nudged by a passing galaxy. Bars are more common now than they were several billion years ago, and some research suggests they do not last forever.",
+      "Hubble first photographed NGC 4394 about ten years ago, almost by chance, while it was studying the neighbouring galaxy Messier 85. This new picture adds observations from a programme working out how star formation comes to an end in galaxies crowded into clusters, by measuring the ages of their star clusters. NGC 4394 is one of 40 galaxies in that study.",
+      "Its light left about 55 million years ago, when the earliest ancestors of horses, no bigger than a small dog, lived in forests.",
+    ],
+  },
   {
     id: "at2016blu",
     date: "2026-11-09",
@@ -58,7 +102,6 @@ export const PINS: Pin[] = [
       "In this picture, X-rays from Chandra are pink, and visible light from the Sloan Digital Sky Survey is blue and white. AT 2016blu is one of a small group of faint dots near the outer edge of the galaxy, close to the middle of the picture.",
       "Its light left about 30 million years ago, not long after ice first began to spread across Antarctica.",
     ],
-    simulation: { id: "black-hole", label: "See a black hole's glowing disc" },
   },
   {
     id: "m30",
@@ -106,7 +149,6 @@ export const PINS: Pin[] = [
       "Ultraviolet light and winds from massive stars nearby probably carved the shape, wearing away the thinner gas and leaving the denser material standing for now. Hubble's visible light view and Webb's infrared views each show something different, and together they help astronomers study how stars form.",
       "Its light left about 7,500 years ago, when farming was spreading into central Europe and writing had not yet been invented.",
     ],
-    simulation: { id: "star-birth", label: "See how a star is born" },
   },
   {
     id: "n159",
@@ -131,7 +173,6 @@ export const PINS: Pin[] = [
       "Its light left 161,000 years ago, when our own species was still young and living in Africa.",
     ],
     reflection: "Our own Sun formed in a cloud of gas like this one, about 4.6 billion years ago.",
-    simulation: { id: "earth", label: "See how our own world was made" },
   },
   {
     id: "ngc-1827",
@@ -175,7 +216,6 @@ export const PINS: Pin[] = [
       "The cluster is so heavy it bends space, and with it the light of galaxies far behind. The stretched orange shapes are much more distant galaxies, magnified and warped as their light passes through.",
       "One shines from just 800 million years after the Big Bang. Its light has been bent along several paths, so we see the same galaxy several times at once.",
     ],
-    simulation: { id: "black-hole", label: "See how gravity bends light" },
   },
   {
     id: "ngc-4698",

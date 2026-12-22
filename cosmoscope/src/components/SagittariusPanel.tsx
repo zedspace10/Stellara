@@ -1,5 +1,4 @@
 import { useEffect, useRef } from 'react';
-import { useLocation } from 'wouter';
 import { X } from 'lucide-react';
 
 interface SagittariusPanelProps {
@@ -135,7 +134,6 @@ function BlackHoleCanvas() {
 }
 
 export default function SagittariusPanel({ open, onClose }: SagittariusPanelProps) {
-  const [, navigate] = useLocation();
   if (!open) return null;
 
   return (
@@ -182,13 +180,6 @@ export default function SagittariusPanel({ open, onClose }: SagittariusPanelProp
 
           <p className="m-0 mt-6 font-serif text-[17px] leading-snug" style={{ color: "#E8ECF1" }}>{SAGITTARIUS_DATA.ehtNote}</p>
 
-          <button
-            onClick={() => { navigate("/simulations/black-hole"); onClose(); }}
-            className="mt-6 w-full rounded-md py-2 text-[14px] font-medium transition-colors hover:bg-white/5"
-            style={{ border: "1px solid #2A3546", color: "#E8ECF1" }}
-          >
-            See how a black hole bends light
-          </button>
         </div>
       </div>
     </>

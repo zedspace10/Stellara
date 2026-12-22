@@ -4,9 +4,10 @@ import { CONTACT_EMAIL } from "@/lib/links";
 
 const LINKS = [
   { href: "/", label: "Universe" },
+  { href: "/note", label: "Notes" },
   { href: "/tonight", label: "Tonight" },
   { href: "/scale", label: "Scale" },
-  { href: "/simulations", label: "Simulations" },
+  { href: "/exoplanets", label: "Other worlds" },
   { href: "/discoveries", label: "This week" },
   { href: "/about", label: "About" },
   { href: "/credits", label: "Sources and credits" },

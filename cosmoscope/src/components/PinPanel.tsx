@@ -42,9 +42,6 @@ export default function PinPanel({ pin, onClose }: { pin: Pin | null; onClose: (
         )}
         <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-[14px]">
           <Link href={`/discoveries#${pin.id}`} className="underline underline-offset-4" style={{ color: "#A9C3E0" }}>Read the whole story</Link>
-          {pin.simulation && (
-            <Link href={`/simulations/${pin.simulation.id}`} className="underline underline-offset-4" style={{ color: "#A9C3E0" }}>{pin.simulation.label}</Link>
-          )}
         </div>
       </div>
     </div>

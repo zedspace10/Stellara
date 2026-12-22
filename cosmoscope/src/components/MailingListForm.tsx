@@ -2,6 +2,8 @@ import { useState } from "react";
 
 export default function MailingListForm() {
   const [email, setEmail] = useState("");
+  // A field people never see. Only automated sign ups fill it in, and the server ignores those.
+  const [website, setWebsite] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [message, setMessage] = useState("");
 
@@ -14,7 +16,7 @@ export default function MailingListForm() {
       const res = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email, website }),
       });
       const data = await res.json() as { ok?: boolean; message?: string; error?: string };
 
@@ -38,6 +40,10 @@ export default function MailingListForm() {
 
   return (
     <form onSubmit={handleSubmit} className="w-full max-w-[28rem]">
+      <div aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, overflow: "hidden" }}>
+        <label htmlFor="mailing-website">Leave this empty</label>
+        <input id="mailing-website" type="text" tabIndex={-1} autoComplete="off" value={website} onChange={(e) => setWebsite(e.target.value)} />
+      </div>
       <div className="flex gap-2">
         <label htmlFor="mailing-email" className="sr-only">Email address</label>
         <input
